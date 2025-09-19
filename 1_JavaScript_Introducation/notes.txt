@@ -1,0 +1,10 @@
+In the javascript there are 3 types of Integrate like 
+1. Inline 
+2. Internal 
+3. External 
+
+The alert() message in JavaScript is basically a popup box used to show information to the user.
+console.log() a JavaScript function that prints messages, values, or results into the browser’s console (not on the web page).
+The prompt() function is used to take input from the user through a popup box.
+The confirm() function is used when you want the user to make a decision — usually Yes/No or OK/Cancel.
+Using document, we can access, read, and change anything on the page (text, images, styles, structure).
